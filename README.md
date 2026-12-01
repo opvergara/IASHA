@@ -34,9 +34,3 @@ Permite identificar y priorizar viviendas con amenaza sanitaria por asbesto en P
 ---
 
 ## ⚡ En 10 segundos entiendes todo:
-
-👉 Amenaza = IASHA  
-👉 Prioridad = IPA  
-👉 Acción = Gobernanza Reparadora  
-
----
