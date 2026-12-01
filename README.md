@@ -16,17 +16,17 @@
 
 ## 🎯 ¿Qué hace esta herramienta?
 
-Permite identificar y priorizar viviendas con riesgo por asbesto en Peñaflor, integrando:
+Permite identificar y priorizar viviendas con amenaza sanitaria por asbesto en Peñaflor, integrando:
 
-✅ IASHA (riesgo estructural)  
-✅ IPA (priorización social)  
+✅ IASHA (Amenaza Sanitaria Habitacional)  
+✅ IPA (Priorización social)  
 ✅ Justicia ambiental  
 
 ---
 
 ## 📊 ¿Qué puedes hacer?
 
-- 🔍 Evaluar riesgo en segundos  
+- 🔍 Evalúa la amenaza en segundos  
 - 🗺️ Ver mapa de 205 viviendas  
 - 📄 Generar informe PDF  
 - 🧭 Priorizar intervención municipal  
