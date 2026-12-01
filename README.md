@@ -1,4 +1,4 @@
-# 🏠 IASHA Dashboard – Amenaza Sanitaria Habitacional por Asbesto en Peñaflor
+# 🏠 IASHA Dashboard – Índice de Amenaza Sanitaria Habitacional al Asbesto en Peñaflor (Asbestos Housing Health Threat Index)
 
 ## 🔎 Explora el Dashboard interactivo
 
@@ -26,7 +26,7 @@ Permite identificar y priorizar viviendas con amenaza sanitaria por asbesto en P
 
 ## 📊 ¿Qué puedes hacer?
 
-- 🔍 Evalúa la amenaza en segundos  
+- 🔍 Evaluar la amenaza en segundos 
 - 🗺️ Ver mapa de 205 viviendas  
 - 📄 Generar informe PDF  
 - 🧭 Priorizar intervención municipal  
